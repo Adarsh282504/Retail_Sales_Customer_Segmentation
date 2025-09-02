@@ -1,0 +1,8 @@
+column,type,description
+TransactionID,STRING,Unique transaction identifier
+CustomerID,STRING,Unique customer identifier
+TransactionDate,DATE,Date of purchase (YYYY-MM-DD)
+Category,STRING,Product category for the transaction
+Amount,NUMERIC,Transaction amount in local currency (₹)
+City,STRING,City where purchase took place
+State,STRING,State where purchase took place
