@@ -32,17 +32,8 @@ Retail-Sales-Customer-Segmentation/
 
 ---
 
-## 🧭 Quick Start
-1. Clone/download this repo.
-2. Open `notebooks/RFM_Analysis.ipynb` and **Run All**.
-3. Open Tableau and connect to the `data/` CSV exports to recreate the dashboard:
-   - Filters: **Geography (State/City)**, **Category**, **Segment**
-   - Charts: Monthly revenue trend, Pareto (80/20), Revenue by segment, KPI cards
-4. (Optional) Run the SQL in `sql/` if loading into a database.
 
----
-
-## 📈 Method (human‑friendly)
+## 📈 Method 
 - **RFM**: How recently a customer bought, how often, and how much they spend.
 - We score each metric from **1–5** and assign intuitive labels (Champions, Loyal, Big Spenders, etc.).
 - A simple uplift simulation shows how targeted emails/offers could return ~**28%** more revenue vs baseline (transparent assumptions documented in the notebook).
@@ -56,11 +47,7 @@ Retail-Sales-Customer-Segmentation/
 
 ---
 
-## 🧪 Reproducibility
-- Data is synthetic and safe for public use.
-- Notebook exports all CSVs used by the dashboard.
 
----
 
-## 📄 Resume‑Friendly Bullet
+## 📄  Bullet
 - *Built an end‑to‑end retail segmentation project (RFM) over 50k+ transactions; shipped an interactive Tableau dashboard with geography/category/segment filters and simulated targeted offers leading to **+28% ROI uplift***.
